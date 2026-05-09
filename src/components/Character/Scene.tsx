@@ -81,9 +81,12 @@ const Scene = () => {
       const onMouseMove = (event: MouseEvent) => {
         handleMouseMove(event, (x, y) => (mouse = { x, y }));
       };
-      let debounce: number | undefined;
+
+      let debounce: ReturnType<typeof setTimeout>;
+
       const onTouchStart = (event: TouchEvent) => {
         const element = event.target as HTMLElement;
+
         debounce = setTimeout(() => {
           element?.addEventListener("touchmove", (e: TouchEvent) =>
             handleTouchMove(e, (x, y) => (mouse = { x, y }))
