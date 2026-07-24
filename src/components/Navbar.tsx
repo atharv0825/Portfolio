@@ -47,11 +47,11 @@ const Navbar = () => {
           <TypingLogo />
         </a>
         <a
-          href="atharvbabar044@gmai.com"
+          href="atharvbabar044@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          atharvbabar044@gmai.com
+          atharvbabar044@gmail.com
         </a>
         <ul>
           <li>
