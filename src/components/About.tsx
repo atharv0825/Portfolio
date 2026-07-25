@@ -9,7 +9,19 @@ const About = () => {
           <span className="me-color">Me</span>
         </h3>
         <p className="para">
-          Hello, I am Atharv Babar, an enthusiastic developer who loves to develop useful applications for solving various problems. I like bringing my ideas to life by developing solutions to make things easier and more interesting for people. I have a passion for developing efficient, intelligent, and creative systems that can help people in their everyday lives.I like working on interesting projects, learning new technologies, and constantly improving my skills and knowledge.
+          Hello, I am Atharv Babar, an enthusiastic Full-Stack Developer passionate
+          about building scalable, intelligent, and user-focused applications. I enjoy
+          solving real-world problems through clean, efficient code and transforming
+          ideas into impactful digital products that deliver meaningful user
+          experiences.
+        </p>
+
+        <p className="para">
+          I love working with modern technologies, especially Java, Spring Boot, React,
+          AWS, and AI-powered solutions. Whether it's designing backend architectures,
+          building cloud-native applications, or exploring new technologies, I am
+          always eager to learn, innovate, and continuously improve my skills while
+          creating software that makes a difference.
         </p>
       </div>
     </div>

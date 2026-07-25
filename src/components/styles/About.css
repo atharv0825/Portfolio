@@ -1,81 +1,83 @@
 .about-section {
   display: flex;
   align-items: center;
-  justify-content: left;
-  place-items: center;
+  justify-content: flex-start;
   position: relative;
-  opacity: 1;
-  height: auto;
   width: var(--cWidth);
   margin: auto;
+  height: auto;
 }
 
 .about-me {
-  padding: 50px 0px;
-  padding-bottom: 0;
   width: 500px;
-  max-width: calc(100% - 15px);
+  max-width: calc(100% - 20px);
+  padding: 50px 0;
 }
 
-/* About Me heading */
+/* Heading */
 .about-me h3 {
   font-size: 42px;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 4px;
-  font-weight: 800;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
 }
 
-/* "About" text */
 .about-white {
-  color: white;
+  color: #fff;
 }
 
-/* "Me" text */
 .me-color {
   color: var(--accentColor);
 }
 
-/* Paragraph text */
+/* Paragraph */
 .about-me p {
   font-size: 24px;
   font-weight: 300;
-  line-height: 38px;
-  letter-spacing: 0.5px;
+  line-height: 1.7;
+  letter-spacing: 0.4px;
   color: #d6d6d6;
+  text-align: justify;
+  margin-bottom: 22px;
 }
 
-@media only screen and (min-width: 600px) {
+.about-me p:last-child {
+  margin-bottom: 0;
+}
+
+.about-me strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Tablets */
+@media (min-width: 600px) {
   .about-section {
     justify-content: center;
   }
 }
 
-@media only screen and (min-width: 768px) {
+/* Small laptops */
+@media (min-width: 768px) {
   .about-me {
-    width: 500px;
     max-width: calc(100% - 70px);
-    transform: translateY(0%);
-  }
-
-  .about-section {
-    opacity: 1;
   }
 }
 
-@media only screen and (min-width: 1025px) {
+/* Desktop */
+@media (min-width: 1025px) {
   .about-section {
+    justify-content: flex-end;
     width: var(--cWidth);
-    justify-content: right;
     max-width: 1920px;
     height: var(--vh);
-    padding: 0px;
-    opacity: 1;
+    padding: 0;
   }
 
   .about-me {
-    padding: 0px;
     width: 50%;
+    padding: 0;
   }
 
   .about-me h3 {
@@ -84,14 +86,14 @@
 
   .about-me p {
     font-size: 1.3vw;
-    line-height: 2vw;
-    font-weight: 300;
+    line-height: 1.8;
   }
 }
 
-@media only screen and (min-width: 1950px) {
+/* Large screens */
+@media (min-width: 1950px) {
   .about-me p {
     font-size: 2rem;
-    line-height: 2.5rem;
+    line-height: 1.8;
   }
 }

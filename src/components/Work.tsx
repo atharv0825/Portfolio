@@ -15,6 +15,7 @@ const projects = [
     tools:
       "Spring Boot, React, Kafka, WebSocket, PostgreSQL, Redis, Docker, AWS",
     image: projectImages.scramblo,
+    link: "https://scramblo.xyz",
   },
   {
     id: "02",
@@ -23,6 +24,7 @@ const projects = [
     tools:
       "React Native, Spring Boot, MongoDB, JWT, Redis, Docker, AWS EC2",
     image: projectImages.spotalert,
+    link: "https://www.linkedin.com/posts/atharv-babar-00a02b264_java-springboot-mongodb-ugcPost-7485355678585434113-V0BG/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEDJrEoBxvwPbtqeREaUpbuyUrFeB8dUTtg"
   },
   {
     id: "03",
@@ -31,6 +33,7 @@ const projects = [
     tools:
       "AWS Lambda, API Gateway, DynamoDB, Serverless Architecture",
     image: projectImages.cloudoptix,
+    link: "https://cloudoptix.netlify.app/"
   },
   {
     id: "04",
@@ -39,6 +42,7 @@ const projects = [
     tools:
       "React, Spring Boot, MongoDB, JWT Authentication, Chart.js, Docker",
     image: projectImages.vaultiq,
+    link: "https://enchanting-mochi-79f5db.netlify.app/"
   },
 ];
 
@@ -119,7 +123,7 @@ const Work = () => {
                 <p>{project.tools}</p>
               </div>
 
-              <WorkImage image={project.image} alt={project.name} />
+              <WorkImage image={project.image} alt={project.name} link={project.link} />
             </div>
           ))}
         </div>
